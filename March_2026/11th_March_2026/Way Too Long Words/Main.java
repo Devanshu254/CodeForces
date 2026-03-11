@@ -1,3 +1,5 @@
+// Problem Link: https://codeforces.com/problemset/problem/71/A
+
 import java.util.*;
 
 public class Main {
